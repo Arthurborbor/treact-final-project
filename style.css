@@ -451,7 +451,8 @@ img {
     max-width: 768px;
     display: flex;
     flex-wrap: wrap;
-    margin-top: 40px;  
+    margin-top: 40px; 
+    width: 100%;
 }
 
 .section {
@@ -546,14 +547,14 @@ h2 {
 }
 
     .feature {
-        width: auto;
+        width: calc(100% / 3);
         max-width: 384px;
     }
 
  .feature__row {
     flex-direction: row;
-    align-items: center;
-    text-align: center;
+    align-items: flex-start;
+    text-align: left;
     padding: 32px 8px;
     margin: 0 16px;
     display: flex;
@@ -561,10 +562,11 @@ h2 {
  }
 
  .feature__img--wrapper {
+    flex-shrink: 0;
     display: flex;
     padding: 20px;
     border: 1px solid #e5e7eb;
-    border-radius: 500px;
+    border-radius: 50%;
     width: 60px;
     margin: 0;
  }
@@ -580,8 +582,8 @@ h2 {
 }
 
  .feature__text {
-        margin-left: 0px;
-        margin-top: 16px;
+        margin-left: 16px;
+        margin-top: 0;
     }
 
       .feature__para {
@@ -2030,7 +2032,7 @@ section {
  }
 
  .testimonial__bottom {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
     padding-top: 4px;
     display: flex;
@@ -2038,7 +2040,7 @@ section {
  }
 
 .testimonial__profile {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
         display: flex;
 }
@@ -2056,8 +2058,9 @@ img {
 }
 
  .testimonial__details {
-        margin-left: 0;
-        margin-top: 8px;
+        margin-left: 16px;
+        margin-top: 0px;
+        text-align: left;
 }
 
 .testimonial__name {
@@ -2074,7 +2077,7 @@ img {
 }
 
 .testimonial__buttons {
-    margin-top: 32px;
+    margin-top: 0px;
     display: flex;
     align-items: center;
  }
@@ -2329,11 +2332,6 @@ svg:not(:root) {
     z-index: 1;
     opacity: 0.5;
 }
-
-
-
-
-
 .footer__blob--2 {
     position: absolute;
     bottom: 0;
@@ -2352,7 +2350,7 @@ svg:not(:root) {
 }
 
 .footer__columns {
-    justify-content: center;
+    justify-content:center;
      margin-top: -48px;
     display: flex;
     flex-wrap: wrap;
@@ -2360,12 +2358,13 @@ svg:not(:root) {
 .footer__column {
     width: auto;
     padding: 0 16px;
-    text-align: center;
-    align-items: center;
+    text-align: left;
+    align-items: flex-start;
     margin-top: 48px;
     display: flex;
     flex-direction: column;
     z-index: 2;
+    
 }
 
  .footer__column--title {
@@ -2413,7 +2412,7 @@ a {
 }
 
 .footer__bottom {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
     display: flex;
     justify-content: space-between;
@@ -2454,7 +2453,7 @@ img {
 
 .footer__socials {
     margin-left: 0px;
-    margin-top: 32px;
+    margin-top: 0px;
     display: flex;
     align-items: center;
 }
@@ -2489,14 +2488,50 @@ svg:not(:root) {
     overflow: hidden;
 }
 
-@media(max-width: 1280px) {
+@media(min-width: 769px) {
+    .footer__columns {
+        justify-content: space-between;
+        width: 100%;
+    }
+    .footer__column {
+        align-items:flex-start;
+        text-align: left;
+        padding: 0;
+    }
+    .footer__column--link {
+        margin-top: 12px;
+    }
+    .footer__bottom {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .footer__copyright, .footer__socials {
+        gap: 16px;
+       }
+
+       @media (max-width: 768px) {
+        .footer__columns {
+            justify-content: center;
+            gap: 32px;
+        }
+        .footer__bottom {
+            flex-direction: column;
+            gap: 24px;
+        } 
+    }
+    .footer__row {
+        flex-direction: column;
+        gap: 0;
+    }
+
     header .row {
         align-items: flex-end;
     }
     .btn__menu {
         display: block;
     }
-}
+
 
 @media (max-width: 1024px) {
 
@@ -2504,9 +2539,7 @@ svg:not(:root) {
     header .row {
         flex-direction: column;
         align-items: center;
-    }
-    footer {
-        padding: 80px 32px;
+    
     }
     .nav__links {
         display: none;
@@ -2518,11 +2551,11 @@ svg:not(:root) {
 @media(max-width: 768px) {
     #quality .row,
     #values .row {
-        flex-direction: column-reverse;
+        flex-direction: row;
     }
     #steps .row,
     #testimonials .row {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
     }
     #pricing .row {
