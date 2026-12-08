@@ -287,13 +287,11 @@ input:not([type="range" i], [type="checkbox" i], [type="radio" i]) {
 
 .header__email--btn {
     position: absolute;
-    top: 8px;
-    right: 8px;
-    bottom: 8px;
+    top: 6px;
+    right: 6px;
     margin: 0;
     z-index: 2;
-    margin: 8px;
-    height: calc(100% - 16px);
+    height: calc(100% - 12px);
     border-radius: 500px;
     width: 160px;
     border:none;
@@ -310,7 +308,7 @@ button {
 
 
 .header__description {
-    width: 40%;
+    width: 100%;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -463,7 +461,7 @@ img {
 #features {
    position: relative;
    justify-content: center;
-    max-width: 768px;
+    max-width: 1280px;
     display: flex;
     flex-wrap: wrap;
     margin-top: 40px; 
@@ -515,12 +513,12 @@ h4 {
 }
 
 #features .section__title {
-    font-size: 36px;
+    font-size: 50px;
     align-items: center;
 }
 
 .section__title {
-    font-size: 36px;
+    font-size: 40px;
     text-align: center;
     line-height: 1.2;
     font-weight: 900;
@@ -555,7 +553,7 @@ h2 {
 
 .features {
     justify-content: center;
-    max-width: 768px;
+    max-width: 1280px;
     display: flex;
     flex-wrap: wrap;
     margin-top: 40px;
@@ -587,8 +585,8 @@ h2 {
  }
 
  .feature__img {
-    width: 24px;
-    height: 24px;
+    width: 500%;
+    height: auto
  }
 
  img {
@@ -680,15 +678,15 @@ h2 {
      }
 
      img {
-        width: 100%;
+        width: 500%;
         overflow-clip-margin: content-box;
         overflow: clip;   
      }
 
      .quality__grid {
     transform: translateX(50%) translateY(50%) scaleX(1) scaleY(1);
-    width: 80px;
-    height: 80px;
+    width: 100%;
+    height: 0;
     position: absolute;
     right: 0px;
     bottom: 0px;
@@ -2081,5 +2079,287 @@ svg:not(:root) {
             margin: 0;
             }
         }
+
+        #features {
+  max-width: none;
+  margin-top: 0;
+  display: block;
+}
+
+.section__tag {
+  margin-top: 0;
+  text-align: inherit;
+}
+
+.testimonial__rating i {
+  color: #f6ad55;
+}
+
+.plans {
+  position: relative;
+  width: 100%;
+}
+
+.plan__name,
+.plan__target {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.value__img--wrapper {
+  margin: 0;
+}
+
+.plan:nth-child(2) .plan__stripe {
+  display: none;
+}
+
+.plan:nth-child(3) .plan__stripe,
+.plan:nth-child(3) .plan__button {
+  color: #f7fafc;
+  background: linear-gradient(115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100%);
+}
+
+.plan:nth-child(2) .plan__name,
+.plan:nth-child(2) .plan__price,
+.plan:nth-child(2) .plan__target,
+.plan:nth-child(2) .plan__duration,
+.plan:nth-child(2) .plan__feature {
+  color: #f7fafc;
+}
+
+.plan:nth-child(2) .plan__button {
+  color: #6415ff;
+  background: #f7fafc;
+}
+
+.plan__middle {
+  margin: 0 -2rem;
+  padding: 2rem;
+  border-top: 2px solid rgb(229, 231, 235);
+  border-bottom: 2px solid rgb(229, 231, 235);
+}
+
+.plan:nth-child(2) .plan__middle {
+  border-color: rgb(102, 126, 234);
+}
+
+.plan__bottom {
+  padding: 2rem;
+}
+
+@media (min-width: 1025px) {
+  h1 {
+    font-size: 48px;
+    text-align: left;
+  }
+
+  .header__description {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .header__description--para {
+    font-size: 18px;
+  }
+
+  .section__title,
+  #features .section__title,
+  #pricing .section__title {
+    font-size: 48px;
+  }
+
+  .section__para {
+    font-size: 18px;
+  }
+
+  .features {
+    max-width: none;
+  }
+
+  .feature__row {
+    padding: 32px 24px;
+    margin: 0;
+  }
+
+  .quality__description,
+  .values__description,
+  .steps__description,
+  .testimonials__description {
+    width: 50%;
+    max-width: 576px;
+    margin-top: 0;
+    text-align: left;
+  }
+
+  .quality__description {
+    margin-right: 64px;
+  }
+
+  #quality .section__title,
+  #quality .section__para,
+  #values .section__title,
+  #values .section__para,
+  #testimonials .section__title,
+  #testimonials .section__para {
+    text-align: left;
+  }
+
+  .quality__img--wrapper,
+  .steps__img--wrapper,
+  .values__img,
+  .testimonials__img {
+    width: 50%;
+    max-width: none;
+  }
+
+  .steps__description,
+  .testimonials__description {
+    padding-left: 64px;
+  }
+
+  .values__description {
+    padding-right: 64px;
+  }
+
+  .step {
+    flex-direction: row;
+    align-items: flex-start;
+    margin: 32px 0 0;
+  }
+
+  .step__description {
+    margin: 0 0 0 24px;
+  }
+
+  .values__list {
+    flex-direction: row;
+    max-width: none;
+    margin: 0;
+  }
+
+  .value {
+    align-items: flex-start;
+  }
+
+  .value:nth-of-type(1) {
+    margin-right: 32px;
+  }
+
+  .plan {
+    flex: 1;
+  }
+
+  .plan__price {
+    font-size: 48px;
+  }
+
+  .plans {
+    align-items: stretch;
+  }
+
+  .testimonial__bottom {
+    justify-content: space-between;
+  }
+
+  .start__row {
+    flex-direction: row;
+  }
+
+  .start__title {
+    width: 50%;
+    font-size: 30px;
+    text-align: left;
+  }
+
+  .start__buttons {
+    width: 50%;
+    margin-top: 0;
+    flex-direction: row;
+  }
+
+  .start__button:nth-child(2) {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .header__img--wrapper {
+    width: 100%;
+  }
+
+  .header__email--btn {
+    top: auto;
+    right: auto;
+    transform: none;
+  }
+
+  #quality .row,
+  #values .row {
+    flex-direction: column-reverse;
+  }
+
+  .quality__img--wrapper {
+    width: 100%;
+    margin: 0;
+  }
+
+  .feature {
+    width: auto;
+    max-width: 384px;
+  }
+
+  .feature__row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .feature__text {
+    margin-left: 0;
+    margin-top: 16px;
+  }
+
+  #features .section__title,
+  #pricing .section__title {
+    font-size: 36px;
+  }
+
+  .testimonials__img {
+    width: 100%;
+  }
+
+  .testimonial__bottom,
+  .testimonial__profile {
+    flex-direction: column;
+  }
+
+  .testimonial__details {
+    margin-left: 0;
+    margin-top: 8px;
+    text-align: center;
+  }
+
+  .testimonial__buttons {
+    margin-top: 32px;
+  }
+
+  .start__title {
+    font-size: 24px;
+  }
+
+  .start__button {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  .start__button:nth-child(1) {
+    margin-right: 0;
+  }
+}
     
 
