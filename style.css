@@ -2001,7 +2001,6 @@ svg:not(:root) {
  
     .plans {
         display: flex;
-        flex-direction: column;
         align-items: center;
         justify-content: center;
         gap: 24px;
@@ -2012,6 +2011,11 @@ svg:not(:root) {
         width: 100%;
         max-width: 384px;
         margin-right: 0;
+    }
+
+    #pricing .row {
+        display: flex;
+        flex-direction: column;
     }
 
     @media (max-width: 1024px) {
