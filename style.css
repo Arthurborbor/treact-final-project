@@ -2053,4 +2053,25 @@ svg:not(:root) {
             transform: translateX(0);
         }
     }
-    
+
+    @media (max-width:640px) {
+        .header__description {
+            width: 100%;
+        }
+        .header__email {
+            flex-direction: column;
+            gap: 16px;
+        }
+        .header__email--input {
+            width: 100%;
+            padding: 16px 32px;
+        .header__email--btn {
+            position: static;
+            width: 100%;
+            height: auto;
+            padding: 16px;
+            margin: 0;
+            }
+        }
+    }
+
