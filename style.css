@@ -1158,13 +1158,14 @@ section {
 
 @media (max-width: 1024px) {
     .plans {
-    flex-direction: column;
+    flex-direction:column;
     align-items: center;
     display: flex;
     position: relative;
     flex-direction: row;
     width: 100%;
     justify-content: space-between;
+    gap: 24px;
     }
 }
 
@@ -1976,7 +1977,7 @@ svg:not(:root) {
     }
     #steps .row,
     #testimonials .row {
-        flex-direction: row;
+        flex-direction: column;
         align-items: center;
     }
     #pricing .row {
@@ -1996,3 +1997,31 @@ svg:not(:root) {
         margin-bottom: 80px;
     }
 }
+
+ 
+    .plans {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+    }
+    .plan {
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+        max-width: 384px;
+        margin-right: 0;
+    }
+
+    @media (max-width: 1024px) {
+        .plans {
+            flex-direction: column;
+            align-items: center;
+        }
+        .plan {
+            width: 100%;
+            flex: auto;
+        }
+        
+    }
